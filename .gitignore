@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+crash.log
+.terragrunt-cache/
+.DS_Store
